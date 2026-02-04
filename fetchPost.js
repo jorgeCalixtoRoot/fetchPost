@@ -13,10 +13,10 @@
 const searchPost = async id => {
     try {
         const url = `https://jsonplaceholder.typicode.com/posts/${id}`
-        const res = await fetch(url)
-        const post = await res.json()
+        const api = await fetch(url)
+        const post = await api.json()
 
-        console.log(post)
+        console.log(post.tittle)
     } catch (error) {
         console.error("El post no pudo ser hallado")
     }
